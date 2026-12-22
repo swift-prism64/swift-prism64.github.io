@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摄影作品网站_摄影作品展示平台_在线摄影作品集</title>
+<meta name="description" content="摄影作品网站提供专业摄影作品展示、作品集管理与高清图片浏览服务，收录风光、人像、街拍、纪实等主题摄影作品，支持关键词检索与专题收藏。">
+<meta name="keywords" content="摄影作品网站,摄影作品展示,摄影作品集,在线摄影作品,摄影作品平台">
+<meta name="theme-color" content="#123a4d">
+<link rel="canonical" href="https://www.yingxiangji.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"摄影作品网站","url":"https://www.yingxiangji.com/","description":"摄影作品网站是一个专注于摄影作品展示与作品集管理的在线平台，覆盖风光、人像、街拍与纪实摄影作品。","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://www.yingxiangji.com/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"摄影作品网站","url":"https://www.yingxiangji.com/","logo":"https://www.yingxiangji.com/logo.png","foundingDate":"2019-05-16","address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"上海","addressLocality":"徐汇区"},"contactPoint":{"@type":"ContactPoint","telephone":"+86-21-5550-8821","contactType":"customer service","availableLanguage":"zh-CN"}}
+</script>
+<style>
+:root{
+  --brand:#123a4d;
+  --brand-2:#1c5d7a;
+  --brand-3:#2f8fb8;
+  --accent:#e0714a;
+  --accent-soft:#fbe6dc;
+  --ink:#16232b;
+  --ink-2:#3c4d57;
+  --muted:#6b7c86;
+  --line:#dde6ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow-s:0 2px 10px rgba(18,58,77,.08);
+  --shadow-m:0 10px 30px rgba(18,58,77,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1rem,4vw,2rem)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.22rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.lead{font-size:1.06rem;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.7rem;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo svg{width:30px;height:30px;flex:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--brand);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e4eff4;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* search */
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem;box-shadow:var(--shadow-s)}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.94rem;width:clamp(90px,18vw,180px);
+  color:var(--ink);padding:.35rem 0;
+}
+.search-box input::placeholder{color:var(--muted)}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.42rem .85rem;font-size:.86rem;
+  font-weight:700;cursor:pointer;transition:transform .18s,background .2s;
+}
+.search-box button:hover{background:#c95f3a;transform:translateY(-1px)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0d2b39 0%,#14455c 45%,#1f6a8c 100%);color:#eaf4f8}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 15%,rgba(224,113,74,.28),transparent 70%),
+             radial-gradient(500px 320px at 10% 90%,rgba(47,143,184,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero p{color:#cfe4ee;max-width:36em}
+.hero .eyebrow{color:#8fd0e8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,113,74,.4)}
+.btn-primary:hover{background:#c95f3a;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f8;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800}
+.hero-stats span{font-size:.82rem;color:#a9c9d8;letter-spacing:.06em}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:20px;box-shadow:0 26px 50px rgba(0,0,0,.4);aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-tag{
+  position:absolute;left:-.5rem;bottom:1.1rem;background:#fff;color:var(--brand);border-radius:12px;
+  padding:.6rem .9rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow-m);
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+
+/* features */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow-s);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-m);border-color:#bcd8e5}
+.card h3{margin-bottom:.4rem;color:var(--brand)}
+.card p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.icon-chip{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:linear-gradient(140deg,#e3f1f7,#cfe6f0);color:var(--brand-2);font-size:1.2rem;font-weight:800;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin-left:auto}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.shot{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-s);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.shot:hover{transform:translateY(-6px);box-shadow:var(--shadow-m)}
+.shot figure{margin:0;position:relative;overflow:hidden;aspect-ratio:3/2;background:#dceaf1}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,58,77,.82);color:#fff;font-size:.74rem;
+  padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;backdrop-filter:blur(4px);
+}
+.shot-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.shot-body h3{margin:0;font-size:1.03rem;color:var(--brand)}
+.shot-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.shot-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);margin-top:.2rem}
+.shot-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.85rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fdfefe;border-radius:8px;padding:.32rem .68rem;font-size:.82rem;
+  font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* two column */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-m);aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2)}
+.check-list li::before{content:"✓";color:var(--brand-3);font-weight:800;flex:none}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow-s)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#b9d6e4;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;color:var(--brand)}
+.step p{font-size:.9rem;margin:0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;box-shadow:var(--shadow-s)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;color:var(--brand);
+  padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .frac{transition:transform .25s;color:var(--brand-3);flex:none}
+.faq-item[data-open="true"] .frac{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;font-size:.94rem;color:var(--ink-2);margin:0}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* stats band */
+.band{background:linear-gradient(120deg,#123a4d,#1f6285);color:#e9f4f9;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff}
+.band span{font-size:.85rem;color:#a8c9d8}
+
+/* subscribe */
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{
+  flex:1 1 220px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.75rem 1rem;font:inherit;font-size:.94rem;
+}
+.subscribe input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(47,143,184,.18)}
+
+/* footer */
+.site-footer{background:#0e2b39;color:#a9c4d1;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#a9c4d1;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7fa0b0}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:#12232c;color:#fff;
+  padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow-m);z-index:300;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-m);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-m);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.72rem .8rem}
+  .search-box input{width:100%}
+  .grid-3,.gallery,.steps{grid-template-columns:1fr}
+  .header-inner{gap:.6rem}
+  .hero-stats gap:1.1rem;
+  .band{grid-template-columns:1fr}
+  .filter-note{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="摄影作品网站 首页">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="28" height="20" rx="5" fill="#123a4d"/><circle cx="16" cy="16" r="6.2" fill="#e0714a"/><circle cx="16" cy="16" r="2.6" fill="#fbe6dc"/><rect x="22" y="9" width="5" height="3" rx="1.5" fill="#8fd0e8"/></svg>
+      摄影作品网站
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#themes" class="active">作品主题</a></li>
+        <li><a href="#gallery">精选作品</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#curve">团队与数据</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-box" id="searchForm" role="search" aria-label="站内摄影作品检索">
+      <input type="search" id="searchInput" placeholder="搜索作品或主题" aria-label="输入关键词检索摄影作品">
+      <button type="submit">检索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Documentary · Portrait · Landscape</span>
+        <h1 id="heroTitle">摄影作品网站，让每一张摄影作品都拥有被看见的舞台</h1>
+        <p class="lead">摄影作品网站专注为摄影师与摄影爱好者搭建稳定的在线摄影作品展示空间。无论是城市街拍、山野风光，还是人物肖像与纪实专题，你都可以在这里整理作品集、检索同类摄影作品、收藏打动自己的画面，并与其他创作者交换对影像的理解。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#gallery">浏览精选摄影作品</a>
+          <a class="btn btn-ghost" href="#join">提交我的摄影作品</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>42,600+</strong><span>已收录摄影作品</span></li>
+          <li><strong>5,800+</strong><span>活跃摄影师</span></li>
+          <li><strong>36</strong><span>细分创作主题</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/id/1015/1200/900" alt="山谷薄雾中的河流与远山风光，作为摄影作品网站首页展示的代表性风光摄影作品" loading="eager" width="1200" height="900">
+        <span class="hero-tag">本周编辑推荐 · 山野与水光</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Themes</span>
+        <h2 id="themesTitle">六大创作主题，覆盖主流摄影作品类型</h2>
+        <p>摄影作品网站按照创作方式与影像语言划分栏目。每个栏目都设有统一的展示规范与排序逻辑，方便浏览者在短时间内找到风格相符的摄影作品，也便于创作者形成连续的系列表达。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">山</div>
+          <h3>风光与自然</h3>
+          <p>清晨的雾、傍晚的云、雨后的溪流。风光摄影作品强调时间与光线的关系，网站为这一主题保留了大图浏览模式，方便观察层次与色彩过渡。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">人</div>
+          <h3>人像与肖像</h3>
+          <p>从环境人像到纯色背景下的人物肖像，人像摄影作品关注被摄者的神态与光位。每张作品标注镜头焦段与主光方向，便于学习与对照。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">街</div>
+          <h3>街拍与城市</h3>
+          <p>路口、便利店、早班地铁。街拍摄影作品追求瞬间的偶然性，网站支持按城市与时间折叠浏览，形成一条属于个人的城市影像动线。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">纪</div>
+          <h3>纪实与专题</h3>
+          <p>纪实摄影作品以组照形式呈现，完整记录一个事件或一段日常。专题页提供文字说明与拍摄时间线，让影像之外的背景同样清楚可读。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">静</div>
+          <h3>静物与日常</h3>
+          <p>窗边的杯子、褪色的墙面、桌面的褶皱。静物摄影作品讲究构图与材质的还原，网站保留了色彩管理说明，便于判断质感表现。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">建</div>
+          <h3>建筑与空间</h3>
+          <p>混凝土地面、玻璃幕墙与天井的光。建筑摄影作品强调线条秩序与透视控制，网站提供网格参考线，辅助观察水平与垂直线误差。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="galleryTitle">精选摄影作品展示，支持标签筛选与收藏</h2>
+        <p>下方的摄影作品来自不同创作者，可按标签快速筛选，也可以直接使用页面顶部的检索框输入关键词。每件作品都可以点赞与收藏，所点即所见，状态即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按主题筛选摄影作品">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="风光" aria-pressed="false">风光</button>
+        <button class="tag" data-filter="人像" aria-pressed="false">人像</button>
+        <button class="tag" data-filter="街拍" aria-pressed="false">街拍</button>
+        <button class="tag" data-filter="纪实" aria-pressed="false">纪实</button>
+        <button class="tag" data-filter="建筑" aria-pressed="false">建筑</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 6 件摄影作品</span>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="shot" data-tags="风光" data-keywords="山野 晨雾 河流 风光摄影">
+          <figure>
+            <img src="https://picsum.photos/id/1018/800/533" alt="清晨薄雾笼罩的山野河流风光摄影作品，前景水面倒映天光" loading="lazy" width="800" height="533">
+            <figcaption>风光</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>河谷的清晨</h3>
+            <p>日出前二十分钟的长曝光，水面平静如镜。用于展示慢门在风光摄影中的作用。</p>
+            <div class="shot-meta"><span>陈墨</span><span>·</span><span>24mm f/11</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="128">♥ 点赞 <b>128</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-tags="人像" data-keywords="人像 侧光 窗边 肖像">
+          <figure>
+            <img src="https://picsum.photos/id/1005/800/533" alt="窗边侧光下的人物肖像摄影作品，人物面部轮廓清晰" loading="lazy" width="800" height="533">
+            <figcaption>人像</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>午后侧光</h3>
+            <p>单灯补光配合自然窗光，人物神态放松。适合观察人像摄影作品中的光比控制。</p>
+            <div class="shot-meta"><span>苏叶</span><span>·</span><span>85mm f/2</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="96">♥ 点赞 <b>96</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-tags="街拍" data-keywords="街拍 城市 行人 雨天">
+          <figure>
+            <img src="https://picsum.photos/id/1074/800/533" alt="雨天城市街道上的行人与倒影，街头摄影作品" loading="lazy" width="800" height="533">
+            <figcaption>街拍</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>雨天第七街</h3>
+            <p>等一次撑伞的人走进画面。街拍摄影作品的价值往往在于等待而非追逐。</p>
+            <div class="shot-meta"><span>程野</span><span>·</span><span>35mm f/2.8</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="211">♥ 点赞 <b>211</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-tags="纪实" data-keywords="纪实 组照 市集 日常">
+          <figure>
+            <img src="https://picsum.photos/id/1080/800/533" alt="市集摊位前忙碌的摊主，纪实摄影作品组照中的一张" loading="lazy" width="800" height="533">
+            <figcaption>纪实</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>早市十二小时</h3>
+            <p>连续跟拍一个早市的完整营业日，以组照形成时间线，呈现日常的呼吸感。</p>
+            <div class="shot-meta"><span>林知舟</span><span>·</span><span>50mm f/2</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="174">♥ 点赞 <b>174</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-tags="建筑" data-keywords="建筑 线条 玻璃幕墙 空间">
+          <figure>
+            <img src="https://picsum.photos/id/1043/800/533" alt="玻璃幕墙与天井构成的城市建筑摄影作品，线条透视强烈" loading="lazy" width="800" height="533">
+            <figcaption>建筑</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>垂直的秩序</h3>
+            <p>对称构图与偏冷色调，强调建筑体块的垂直节奏。可用于对照建筑摄影作品的透视校准。</p>
+            <div class="shot-meta"><span>沈砚</span><span>·</span><span>16mm f/8</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="88">♥ 点赞 <b>88</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="shot" data-tags="风光" data-keywords="风光 海岸 长曝光 礁石">
+          <figure>
+            <img src="https://picsum.photos/id/1039/800/533" alt="海岸礁石与长曝光形成的水雾风光摄影作品" loading="lazy" width="800" height="533">
+            <figcaption>风光</figcaption>
+          </figure>
+          <div class="shot-body">
+            <h3>礁石与潮汐</h3>
+            <p>三十秒长曝光把浪花拉成柔雾，岩石保持锐利，形成质感对比。</p>
+            <div class="shot-meta"><span>陈墨</span><span>·</span><span>17mm f/9</span></div>
+            <div class="shot-actions">
+              <button class="mini-btn like" data-count="152">♥ 点赞 <b>152</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="#gallery">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的摄影作品，请尝试其他关键词，例如“风光”“人像”或“街拍”。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Workflow</span>
+        <h2 id="processTitle">从拍摄到上线，一套清晰的摄影作品管理方式</h2>
+        <p>很多人把照片存在硬盘里，几年后却找不到最有价值的那几张。摄影作品网站希望改变这种状态：用统一的流程把散落的影像整理成可检索、可分享的摄影作品集，让创作有迹可循。</p>
+        <ul class="check-list">
+          <li><strong>选片</strong>：按主题与完成度筛选，保留差异明显、表达完整的画面，删掉重复的备选。</li>
+          <li><strong>后期</strong>：统一白平衡与对比度，避免同一组摄影作品出现风格断层。</li>
+          <li><strong>标注</strong>：填写标题、时间、地点与器材参数，让摄影作品自带说明。</li>
+          <li><strong>归档</strong>：按系列而非时间组织作品集，为后续的专题延伸留出结构。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/id/1058/900/720" alt="摄影师在调色台前整理照片的摄影作品管理场景，体现作品集整理流程" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section id="steps-band" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="stepsTitle">四步完成你的在线摄影作品集</h2>
+        <p>平台把上传、审核、排版与发布拆成四个环节，每一步都有明确的状态提示，摄影师可以在任何时间继续未完成的编辑。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创建作品集</h3>
+          <p>为系列取一个名字，设定主题标签与封面，摄影作品集的结构在第一次上传时即可确定。</p>
+        </div>
+        <div class="step">
+          <h3>上传高品质原图</h3>
+          <p>支持批量上传，自动生成展示尺寸与缩略图，原图与展示图分开保存，便于下载与二次使用。</p>
+        </div>
+        <div class="step">
+          <h3>补充文字与参数</h3>
+          <p>为每张摄影作品填写拍摄时间、地点与器材信息，专题页面会自动汇总为可读的时间线。</p>
+        </div>
+        <div class="step">
+          <h3>发布与分享</h3>
+          <p>发布后生成独立链接，可直接分享给编辑、客户或朋友，访问数据可在后台查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="curve" aria-labelledby="curveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="curveTitle">团队与社区数据，支撑持续的摄影作品创作</h2>
+        <p>网站由一群长期拍摄的摄影师与编辑共同维护，内容审核标准关注影像表达的完整度，而不是单纯的设备参数。我们希望这里是一个可以安静看片的摄影作品展示平台。</p>
+      </div>
+      <div class="band">
+        <div><strong>4,100+</strong><span>在线摄影作品集</span></div>
+        <div><strong>186</strong><span>线上专题策划</span></div>
+        <div><strong>52</strong><span>年度摄影作品评选</span></div>
+        <div><strong>98%</strong><span>创作者续传率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于摄影作品网站的常见问题</h2>
+        <p>以下问题整理自创作者与浏览者最常提到的疑问，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">上传摄影作品有格式与尺寸要求吗？<span class="frac" aria-hidden="true">＋</span></button>
+          <p class="faq-a">展示图建议使用长边 2048 像素以上的 JPEG 文件，单张不超过 20MB。原图可另行归档，网站会自动生成适合网页加载的展示尺寸，保证浏览流畅。</p>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">我可以为摄影作品设置访问权限吗？<span class="frac" aria-hidden="true">＋</span></button>
+          <p class="faq-a">可以。作品集支持公开、仅链接可见与私密三种状态，私密状态的摄影作品不会出现在检索结果与推荐栏目中，适合整理尚未完成的系列。</p>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">网站如何判断一幅作品是否可以入选？<span class="frac" aria-hidden="true">＋</span></button>
+          <p class="faq-a">编辑主要依据画面完成度、投稿信息完整度与系列的一致性判断。设备参数不是门槛，手机摄影作品同样可以进入推荐位。</p>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">浏览者点赞与收藏的数据会被记录吗？<span class="frac" aria-hidden="true">＋</span></button>
+          <p class="faq-a">点赞数与收藏状态只会以匿名汇总的形式反馈给创作者，帮助其判断哪一类摄影作品更容易被看到，不涉及个人身份信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Join Us</span>
+        <h2 id="joinTitle">投稿入口：把你的摄影作品集放上来</h2>
+        <p>如果你有正在进行的系列拍摄，或者已经完成但尚未公开的专题，欢迎通过下方入口提交。审核通常在三个工作日内完成，通过后作品会进入对应的主题栏目与周推荐池。</p>
+        <p>提交时请附上作品主题、拍摄时间与一段两百字以内的说明。说明文字会直接影响摄影作品在专题页中的呈现方式，请尽量写清楚拍摄的缘由与想表达的内容。</p>
+        <div class="subscribe">
+          <input type="email" id="emailInput" placeholder="填写邮箱，接收审核结果" aria-label="填写投稿联系邮箱">
+          <button class="btn btn-primary" id="submitBtn" type="button">提交投稿</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://picsum.photos/id/1067/900/720" alt="摄影师整理相册与摄影作品集的桌面场景，用于投稿入口展示" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>摄影作品网站</h3>
+        <p style="font-size:.92rem;color:#9fbecd;margin:0">专注摄影作品展示与作品集管理的在线平台，收录风光、人像、街拍、纪实与建筑等主题摄影作品，服务于摄影师与摄影爱好者。</p>
+      </div>
+      <div>
+        <h3>主题栏目</h3>
+        <ul>
+          <li><a href="#themes">风光与自然</a></li>
+          <li><a href="#themes">人像与肖像</a></li>
+          <li><a href="#themes">街拍与城市</a></li>
+          <li><a href="#themes">纪实与专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#gallery">精选作品</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#curve">社区数据</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li><a href="#join">作品投稿入口</a></li>
+          <li><a href="#faq">展示规范说明</a></li>
+          <li>邮箱：hello@yingxiangji.com</li>
+          <li>地址：上海市徐汇区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 摄影作品网站 · 摄影作品展示与作品集平台</span>
+      <span>摄影作品网站 · 在线摄影作品集 · 摄影作品展示平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 标签筛选 + 关键词检索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#filterBar .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .shot'));
+  var note = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagsStr = card.getAttribute('data-tags') || '';
+      var kw = card.getAttribute('data-keywords') || '';
+      var text = (card.textContent + ' ' + kw).toLowerCase();
+      var matchTag = currentFilter === 'all' || tagsStr.indexOf(currentFilter) > -1;
+      var matchQuery = !currentQuery || text.indexOf(currentQuery) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '当前显示 ' + visible + ' 件摄影作品';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tag.setAttribute('aria-pressed','true');
+      currentFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery) toast('已检索“' + searchInput.value.trim() + '”相关摄影作品');
+    document.getElementById('gallery').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      currentQuery = '';
+      applyFilter();
+    }
+  });
+
+  /* 点赞 + 收藏 + 复制链接 */
+  document.getElementById('galleryGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var b = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? base + 1 : base;
+      toast(liked ? '已为这件摄影作品点赞' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到我的摄影作品列表' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('作品链接已复制');
+        }, function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        toast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.getAttribute('data-open') === 'true';
+    item.setAttribute('data-open', isOpen ? 'false' : 'true');
+    q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  });
+
+  /* 投稿入口 */
+  var submitBtn = document.getElementById('submitBtn');
+  var emailInput = document.getElementById('emailInput');
+  submitBtn.addEventListener('click', function(){
+    var val = emailInput.value.trim();
+    if(!val){
+      toast('请先填写联系邮箱再提交投稿');
+      emailInput.focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      toast('邮箱格式看起来不正确，请检查后再试');
+      emailInput.focus();
+      return;
+    }
+    toast('投稿已提交，审核结果将发送至 ' + val);
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
