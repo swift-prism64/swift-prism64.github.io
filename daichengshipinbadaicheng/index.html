@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大城视频_廊坊大城短视频拍摄_大城视频制作公司</title>
+<meta name="description" content="大城视频专注河北廊坊大城本地短视频拍摄与视频制作，提供企业宣传片、电商带货视频、活动纪实、直播导播与后期剪辑服务，团队就近上门、交付快速。">
+<meta name="keywords" content="大城视频,大城短视频拍摄,大城视频制作,廊坊大城视频公司,大城企业宣传片">
+<meta name="author" content="大城视频">
+<meta name="theme-color" content="#123c4a">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大城视频_廊坊大城短视频拍摄_大城视频制作公司">
+<meta property="og:description" content="大城视频专注河北廊坊大城本地短视频拍摄与视频制作，提供企业宣传片、电商带货视频、活动纪实与后期剪辑服务。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#0f6b7d;
+  --brand-dark:#123c4a;
+  --brand-light:#e6f2f5;
+  --accent:#e2703a;
+  --accent-soft:#fdeee6;
+  --ink:#1c2a30;
+  --ink-soft:#4d626b;
+  --line:#d6e1e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,60,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;color:var(--brand-dark)}
+h1{font-size:clamp(1.7rem,4vw,2.75rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);
+  background:var(--brand-light);padding:.25em .9em;border-radius:999px;margin-bottom:.8em;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  padding:.72em 1.6em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.25s ease;
+  background:var(--accent);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:#c85c29;transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);display:flex;align-items:center;gap:.45em}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.35em .7em;font-size:1.2rem;color:var(--brand-dark);cursor:pointer;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5em .85em;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:.2s;font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.site-nav a.active{color:var(--brand);background:var(--brand-light)}
+.nav-cta{margin-left:.6rem}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,var(--brand-dark) 0%,#17596b 55%,#1d7f95 100%);
+  color:#eaf6f9;padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,112,58,.35),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe6ee;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.badge{
+  font-size:.82rem;padding:.35em .95em;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#e6f4f8;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-actions .btn.ghost{border-color:rgba(255,255,255,.65);color:#fff}
+.hero-actions .btn.ghost:hover{background:#fff;color:var(--brand-dark)}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-note{
+  position:absolute;left:-1.2rem;bottom:-1.2rem;background:#fff;color:var(--brand-dark);
+  border-radius:14px;padding:.7rem 1rem;font-size:.85rem;box-shadow:var(--shadow);
+  max-width:14rem;
+}
+.hero-note strong{display:block;color:var(--accent)}
+
+/* 通用板块 */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 服务卡 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.28s ease;display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d6df}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.3rem;font-weight:700;
+}
+.card h3{margin:.4em 0 .2em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .tags{margin-top:auto;padding-top:.8rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.76rem;background:var(--accent-soft);color:#a94a1c;padding:.2em .7em;border-radius:999px}
+
+/* 筛选与作品 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type="search"]{
+  flex:1 1 16rem;min-width:12rem;padding:.65em 1em;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light)}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4em 1em;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.28s ease;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work:hover .thumb img{transform:scale(1.06)}
+.work-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work-body h3{font-size:1.05rem;margin:0}
+.work-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.work-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7a8f98;margin-top:.3rem;flex-wrap:wrap}
+.work-actions{display:flex;gap:.45rem;margin-top:auto;padding-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .85em;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.35em;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a94a1c}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty-hint{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);
+  display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 数据 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;
+}
+.stat .num{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;color:var(--brand);display:block;line-height:1.1}
+.stat .lbl{font-size:.86rem;color:var(--ink-soft)}
+
+/* 文章 */
+.articles{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.article:hover{box-shadow:var(--shadow);border-color:#b9d6df}
+.article h3{font-size:1.08rem}
+.article p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .6rem}
+.article .meta{font-size:.8rem;color:#7a8f98}
+.article-open{
+  border:0;background:none;color:var(--brand);font-size:.86rem;font-weight:600;
+  cursor:pointer;padding:0;margin-top:.4rem;
+}
+.article-open:hover{text-decoration:underline}
+.article-more{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-soft)}
+.article.open .article-more{display:block}
+
+/* FAQ */
+.faq{max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 3rem 1.05rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--accent);font-size:1.3rem;font-weight:700;transition:.2s;
+}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.contact-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft)}
+.contact-list strong{color:var(--brand-dark);min-width:5.5em;display:inline-block}
+.form-row{display:grid;gap:.7rem}
+.form-row label{font-size:.88rem;color:var(--brand-dark);font-weight:600}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{
+  border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);
+}
+.form-msg{font-size:.88rem;color:var(--brand);min-height:1.4em}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#c8dde4;padding:2.8rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c4cd;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fadb8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* 浮动 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:70;transition:.25s;
+}
+.to-top.show{display:grid;place-items:center}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-note{left:auto;right:1rem;bottom:-.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;width:100%;order:3;margin:.6rem 0 0;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.1rem}
+  .site-nav a{padding:.7em .8em}
+  .nav-cta{display:none}
+  .grid-3,.works,.articles,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.6rem}
+  .hero-note{position:static;margin-top:1rem;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="大城视频 首页"><span class="dot" aria-hidden="true"></span>大城视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">拍摄服务</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+      <a href="#contact" class="btn nav-cta" style="margin-left:auto">预约拍摄</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">廊坊大城 · 本地影像团队</span>
+        <h1 id="hero-title">大城视频，把大城的人和生意拍成看得懂、记得住的画面</h1>
+        <p class="lead">大城视频扎根廊坊大城，服务本地企业与商户。无论是企业宣传片、电商带货视频、活动纪实，还是直播导播与后期剪辑，我们都在县城周边就近上门，用真实的镜头讲清产品与故事。</p>
+        <div class="hero-badges">
+          <span class="badge">本地团队上门</span>
+          <span class="badge">4K 实拍交付</span>
+          <span class="badge">最快 72 小时出片</span>
+          <span class="badge">脚本策划+拍摄+剪辑一体</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#works" class="btn">查看案例作品</a>
+          <a href="#contact" class="btn ghost">免费获取方案</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://picsum.photos/seed/dacheng-video-hero/900/620" alt="大城视频团队在大城产业园区使用稳定器与摄影机拍摄企业宣传片素材" width="900" height="620" loading="eager">
+        <div class="hero-note">
+          <strong>拍摄现场</strong>
+          大城红木产业园区 · 企业形象片实拍
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">拍摄服务</span>
+        <h2 id="services-title">大城视频提供哪些影像制作服务</h2>
+        <p>大城视频围绕本地产业与日常经营场景，把视频制作拆成看得见的环节：先理清想表达什么，再决定怎么拍、拍多久、交付什么。不同预算与用途，对应不同的拍摄方案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>企业宣传片</h3>
+          <p>适合大城本地工厂、红木家具企业、门窗建材商户与产业园区。从厂区航拍、车间工艺到人物访谈，建立可信的品牌形象。</p>
+          <div class="tags"><span class="tag">形象片</span><span class="tag">航拍</span><span class="tag">访谈</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>短视频与带货视频</h3>
+          <p>面向抖音、视频号与快手等平台的竖屏短视频制作。以产品卖点拆解、场景演示与口播脚本为主，帮助本地商家提升内容更新效率。</p>
+          <div class="tags"><span class="tag">竖屏</span><span class="tag">口播</span><span class="tag">批量产出</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>活动与会议纪实</h3>
+          <p>开业庆典、招商会、行业展会、答谢晚宴与文体活动的全程跟拍，多机位记录，当天可先出精剪快片，用于朋友圈与社群传播。</p>
+          <div class="tags"><span class="tag">多机位</span><span class="tag">快剪</span><span class="tag">纪实</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>直播导播支持</h3>
+          <p>为本地商贸活动与展会提供直播推流、导播切换、字幕包装与现场拾音，画面稳定、声音清楚，适合线上招商与客户远程参观。</p>
+          <div class="tags"><span class="tag">推流</span><span class="tag">导播台</span><span class="tag">现场拾音</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>后期剪辑与包装</h3>
+          <p>已有素材的二次剪辑、调色、字幕、配乐与动态包装。老素材重新整理，配合大城视频的模板与节奏调整，让内容更利落。</p>
+          <div class="tags"><span class="tag">调色</span><span class="tag">字幕</span><span class="tag">动态包装</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>摄影与平面配套</h3>
+          <p>视频之外，同步拍摄产品图、工厂实景图与企业团队照，形成视频与图文一致的视觉资料，方便官网、画册与电商详情页统一使用。</p>
+          <div class="tags"><span class="tag">产品图</span><span class="tag">实景图</span><span class="tag">团队照</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">案例作品</span>
+        <h2 id="works-title">大城视频近期案例与作品精选</h2>
+        <p>以下为大城视频阶段性地整理的案例合集，涵盖红木家具、现代农业、门窗建材、本地餐饮与展会活动等方向。可按关键词筛选，也可直接搜索项目名称或行业。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索案例</label>
+        <input type="search" id="workSearch" placeholder="搜索案例，例如「红木」「开业」「竖屏」" aria-label="搜索案例">
+        <div class="filters" role="group" aria-label="按类别筛选案例">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="企业宣传片" aria-pressed="false">企业宣传片</button>
+          <button class="filter-btn" data-filter="短视频" aria-pressed="false">短视频</button>
+          <button class="filter-btn" data-filter="活动纪实" aria-pressed="false">活动纪实</button>
+          <button class="filter-btn" data-filter="直播" aria-pressed="false">直播导播</button>
+        </div>
+      </div>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-cat="企业宣传片" data-keywords="红木 家具 工厂 航拍">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-hongmu/640/400" alt="大城红木家具工厂车间实拍，工匠正在打磨榫卯结构" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>红木家具企业形象片</h3>
+            <p>以木料仓、雕刻车间与成品展厅三段落推进，配合匠人访谈，呈现工艺与时间的关系。</p>
+            <div class="work-meta"><span>大城红木产业</span><span>3 分 20 秒</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="42" aria-label="点赞该案例">♥ 点赞 <span class="like-num">42</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/hongmu" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="短视频" data-keywords="门窗 建材 竖屏 口播">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-window/640/400" alt="大城门窗建材商户门店内拍摄竖屏短视频，师傅正在演示型材断面" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>门窗建材竖屏短视频组</h3>
+            <p>围绕型材断面、隔音测试与安装细节，一周内产出 12 条竖屏内容，统一片头与字幕规范。</p>
+            <div class="work-meta"><span>大城建材商贸</span><span>45 秒 ×12</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="67" aria-label="点赞该案例">♥ 点赞 <span class="like-num">67</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/menchuang" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="活动纪实" data-keywords="开业 庆典 快剪 多机位">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-open/640/400" alt="大城商业街商户开业庆典现场，大城视频拍摄团队使用双机位记录剪彩环节" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>商业街开业庆典纪实</h3>
+            <p>双机位采集剪彩、舞狮与顾客互动，当天晚上交付 60 秒快剪版本，方便社群即时发布。</p>
+            <div class="work-meta"><span>大城商业街</span><span>60 秒快剪</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="35" aria-label="点赞该案例">♥ 点赞 <span class="like-num">35</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/kaiye" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="直播" data-keywords="展会 招商 推流 导播">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-live/640/400" alt="大城本地展会上，大城视频搭建的直播导播台与多机位推流设备" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>招商推介会直播导播</h3>
+            <p>两路机位加演示画面叠加，实时字幕与幻灯片切换，保障线上观众完整观看园区推介内容。</p>
+            <div class="work-meta"><span>大城产业园</span><span>3 小时直播</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="28" aria-label="点赞该案例">♥ 点赞 <span class="like-num">28</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/live" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="企业宣传片" data-keywords="农业 冷链 农产品 基地">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-farm/640/400" alt="大城现代农业基地的大棚与分装车间，视频团队正在拍摄农产品分拣流程" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>农产品基地与冷链宣传片</h3>
+            <p>从大棚采摘到分装出库，用镜头串联供应链节点，便于对接商超与线上渠道客户。</p>
+            <div class="work-meta"><span>大城农业合作社</span><span>2 分 15 秒</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="51" aria-label="点赞该案例">♥ 点赞 <span class="like-num">51</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/farm" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="短视频" data-keywords="餐饮 探店 本地生活 口播">
+          <div class="thumb"><img src="https://picsum.photos/seed/dacheng-food/640/400" alt="大城本地餐饮店内，摄影师用补光灯拍摄菜品特写短视频" width="640" height="400" loading="lazy"></div>
+          <div class="work-body">
+            <h3>本地餐饮探店短视频</h3>
+            <p>以店内环境、招牌菜与制作过程为线索，配合自然口播，适合新店开业与季节性菜单更新。</p>
+            <div class="work-meta"><span>大城本地生活</span><span>40 秒 ×6</span><span>2026</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-count="73" aria-label="点赞该案例">♥ 点赞 <span class="like-num">73</span></button>
+              <button class="mini-btn save" aria-label="收藏该案例">☆ 收藏</button>
+              <button class="mini-btn copy" data-link="https://www.example.com/works/food" aria-label="复制案例链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的案例，换个关键词试试，例如「红木」「直播」。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2 id="process-title">大城视频的四步制作流程</h2>
+        <p>一次顺畅的视频制作，取决于前期把问题问清楚。大城视频把合作拆成四个阶段，每个阶段都有明确的交付物，避免拍摄当天才发现方向不一致。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>确认视频用途、发布平台、时长与预算区间，明确要解决的具体问题，是招商、招聘还是卖货。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜</h3>
+          <p>输出文字脚本与镜头清单，标注拍摄地点、人物与道具需求，客户确认后再安排档期。</p>
+        </div>
+        <div class="step">
+          <h3>实地拍摄</h3>
+          <p>团队携带摄影机、稳定器、灯光与收音设备进场，按分镜执行，现场同步检查素材可用性。</p>
+        </div>
+        <div class="step">
+          <h3>后期交付</h3>
+          <p>粗剪确认结构，再进入精剪、调色、字幕与配乐，按约定版本交付成片与素材。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><span class="num">180+</span><span class="lbl">本地拍摄项目</span></div>
+        <div class="stat"><span class="num">72h</span><span class="lbl">最快交付周期</span></div>
+        <div class="stat"><span class="num">9</span><span class="lbl">覆盖乡镇与园区</span></div>
+        <div class="stat"><span class="num">4.9</span><span class="lbl">客户回访评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业观察</span>
+        <h2 id="insight-title">关于大城视频与本地影像的几点观察</h2>
+        <p>县域市场的内容需求正在变化：客户不再只关心画面是否漂亮，更在意视频能不能被看懂、被转发、被记住。以下是团队在实际项目中积累的一些判断。</p>
+      </div>
+      <div class="articles">
+        <article class="article">
+          <h3>为什么大城的企业越来越需要自己的视频素材库</h3>
+          <p class="meta">2026-11-28 · 团队笔记</p>
+          <p>工厂的生产线、展厅的细节、师傅的手上功夫，这些都是年年都有人问的资产。把它们拍一次、存下来，比每次临时凑素材更省成本。</p>
+          <button class="article-open" aria-expanded="false">展开全文</button>
+          <div class="article-more">
+            <p>不少本地企业之前的做法，是等有活动或来客户时临时找人拍几条。结果素材零散、风格不统一，真正要做官网或参展时反而挑不出可用的镜头。大城视频建议的做法是建立一次成型的素材库：把厂区、设备、产品和核心人员分别拍齐，再按季度补充新品与新场景。这样无论是做宣传片、招商资料还是电商详情页，都能快速组合，节省反复沟通的时间。</p>
+          </div>
+        </article>
+        <article class="article">
+          <h3>竖屏短视频的节奏感，比器材更重要</h3>
+          <p class="meta">2026-11-19 · 拍摄心得</p>
+          <p>三秒之内讲清看点，是竖屏内容的基本要求。开头一句口播、一个对比画面，往往比昂贵的镜头更能留住观众。</p>
+          <button class="article-open" aria-expanded="false">展开全文</button>
+          <div class="article-more">
+            <p>在大城本地商户的拍摄中，我们通常会把最强的一个细节提到最前面：可能是型材切面，可能是一道菜下锅的瞬间，也可能是安装师傅拧紧最后一颗螺丝的动作。先给结论，再补过程，观众才有动力看完。剪辑上减少无效转场，字幕控制在每屏不超过一行，背景音乐音量压在人声之下，这些看起来简单的处理，往往直接决定完播率。</p>
+          </div>
+        </article>
+        <article class="article">
+          <h3>活动纪实最容易被忽略的是声音</h3>
+          <p class="meta">2026-11-06 · 现场经验</p>
+          <p>签到、致辞、抽奖，现场声音嘈杂。如果收音没处理好，画面再稳，后期也很难救回来。</p>
+          <button class="article-open" aria-expanded="false">展开全文</button>
+          <div class="article-more">
+            <p>大城视频在活动拍摄前会先确认三件事：现场有没有调音台、主持人是否使用领夹麦、是否有必要加一路环境收声。确认清楚之后，再决定是直接取调音台信号，还是在重点环节布置独立录音设备。有了干净的人声，后期才能把致辞和采访剪成有信息量的段落，而不是只能配音乐凑画面。</p>
+          </div>
+        </article>
+        <article class="article">
+          <h3>直播导播不只是“架个机器开播”</h3>
+          <p class="meta">2026-10-24 · 技术笔记</p>
+          <p>多机位切换、字幕提示、网络备份，这些细节决定一场直播是否专业，也决定观众愿不愿意待下去。</p>
+          <button class="article-open" aria-expanded="false">展开全文</button>
+          <div class="article-more">
+            <p>我们在大城产业园的推介会直播中，会准备主备两条网络链路，现场导播台同时接入固定机位与游机，幻灯片信号单独一路，避免切画面时丢失信息。直播前至少彩排一次，确认音画同步、字幕内容与网络稳定性。对观众来说，流畅清晰的呈现就是最直接的专业感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于大城视频的常见问题</h2>
+        <p>以下整理了大城本地客户在沟通中最常问到的问题，涉及档期、费用、交付与素材使用。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大城视频的拍摄范围只限大城县城吗？</button>
+          <div class="faq-a"><p>主要服务廊坊大城及周边乡镇、产业园区，也承接廊坊市区与周边县市的拍摄需求。县城范围内当天往返较方便，偏远区域会提前沟通交通与时间安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条企业宣传片大概需要多少钱？</button>
+          <div class="faq-a"><p>费用与时长、机位数量、是否需要航拍与演员、后期包装复杂度有关。大城视频会在了解用途后给出分档方案，并明确包含的拍摄天数与修改次数，避免后期追加。可以先联系获取一份基础报价清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频可以批量拍摄吗？</button>
+          <div class="faq-a"><p>可以。常见做法是一次进场、集中拍摄多条内容，通过更换场景、台词与道具提高效率。大城视频会先准备脚本清单与拍摄顺序，减少现场等待时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付周期一般多久？</button>
+          <div class="faq-a"><p>短视频与活动快剪通常 3 至 5 个工作日交付；企业宣传片根据时长与后期复杂度，一般在 1 至 3 周。紧急项目可协调加急处理，具体以档期为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原始素材可以给到我们吗？</button>
+          <div class="faq-a"><p>可以，原始素材与成片一并交付，便于企业后续自行二次使用。大城视频会按项目分类整理素材文件，并说明哪些镜头更适合再次剪辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期修改次数怎么算？</button>
+          <div class="faq-a"><p>粗剪阶段确认整体结构，精剪阶段确认细节与字幕。合同内通常包含两轮修改，超出部分按实际工作量协商，前期确认越充分，返工越少。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系合作</span>
+        <h2 id="contact-title">预约大城视频，聊聊你的拍摄需求</h2>
+        <p>把用途、时间和预算区间告诉我们，大城视频会在一个工作日内回复初步建议与档期情况。也可以直接留言，我们会安排一次免费的需求梳理。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系方式</h3>
+          <ul class="contact-list">
+            <li><strong>品牌名称</strong>大城视频</li>
+            <li><strong>服务区域</strong>廊坊大城及周边乡镇与产业园区</li>
+            <li><strong>合作电话</strong>0316-000-0000</li>
+            <li><strong>商务邮箱</strong>hello@dachengvideo.example</li>
+            <li><strong>拍摄地址</strong>大城县城产业园区影像工作室</li>
+            <li><strong>服务时间</strong>周一至周日 08:30–20:00</li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>提交需求</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="cf-name">称呼</label>
+              <input id="cf-name" name="name" type="text" placeholder="请输入您的姓名或公司名称" required>
+            </div>
+            <div class="form-row">
+              <label for="cf-type">需求类型</label>
+              <select id="cf-type" name="type">
+                <option>企业宣传片</option>
+                <option>短视频与带货视频</option>
+                <option>活动与会议纪实</option>
+                <option>直播导播支持</option>
+                <option>后期剪辑与包装</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="cf-msg">简要说明</label>
+              <textarea id="cf-msg" name="msg" rows="4" placeholder="例如：线下门店开业，需要当天出 60 秒快剪"></textarea>
+            </div>
+            <div class="form-row">
+              <button type="submit" class="btn">提交需求</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>大城视频</h4>
+        <p>大城视频是扎根廊坊大城的本地影像团队，专注企业宣传片、短视频拍摄、活动纪实与直播导播，用清晰的脚本与稳定的现场执行，服务本地企业与商户的内容表达。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#services">企业宣传片拍摄</a></li>
+          <li><a href="#services">竖屏短视频制作</a></li>
+          <li><a href="#services">活动会议纪实</a></li>
+          <li><a href="#services">直播导播支持</a></li>
+          <li><a href="#services">后期剪辑与包装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大城视频 · 廊坊大城短视频拍摄与视频制作</span>
+      <span>大城视频提醒：拍摄请提前预约档期</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "大城视频",
+  "description": "大城视频是河北廊坊大城本地短视频拍摄与视频制作团队，提供企业宣传片、短视频制作、活动纪实、直播导播与后期剪辑服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "廊坊市大城县",
+    "addressRegion": "河北省",
+    "addressCountry": "CN"
+  },
+  "telephone": "0316-000-0000",
+  "email": "hello@dachengvideo.example",
+  "areaServed": "廊坊大城及周边乡镇与产业园区",
+  "priceRange": "¥¥",
+  "openingHours": "Mo-Su 08:30-20:00",
+  "url": "https://www.example.com/"
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 案例筛选与搜索
+  var searchInput = document.getElementById('workSearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var cat = w.getAttribute('data-cat');
+      var kw = (w.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (w.textContent || '').toLowerCase() + ' ' + kw;
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏 / 复制链接
+  document.getElementById('workGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-label', liked ? '取消点赞该案例' : '点赞该案例');
+      return;
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+      return;
+    }
+    if(btn.classList.contains('copy')){
+      var link = btn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('案例链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('案例链接已复制'); }
+        catch(err){ showToast('请手动复制链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  // 文章展开
+  document.querySelectorAll('.article-open').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var open = art.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 联系表单
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cf-name').value.trim();
+    var type = document.getElementById('cf-type').value;
+    if(!name){
+      formMsg.textContent = '请先填写您的称呼或公司名称。';
+      document.getElementById('cf-name').focus();
+      return;
+    }
+    formMsg.textContent = '已收到「' + name + '」关于' + type + '的需求，大城视频将在一个工作日内与您联系。';
+    form.reset();
+    showToast('需求已提交，感谢信任大城视频');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['services','works','process','insight','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
