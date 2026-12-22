@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日攻多人_日攻多人官方站_多人协同攻防全流程解析</title>
+<meta name="description" content="日攻多人官方品牌站：聚焦日攻多人协同攻防体系，提供多人协作流程、日攻多人训练体系、看板工具与实战复盘，助团队高效开展每日多人协同作业。">
+<meta name="keywords" content="日攻多人,日攻多人协同,日攻多人流程,多人攻防协同,日攻多人复盘">
+<link rel="canonical" href="https://www.rigongduoren.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日攻多人_日攻多人官方站_多人协同攻防全流程解析">
+<meta property="og:description" content="日攻多人官方品牌站，讲解多人协同攻防的流程、工具、训练与复盘，帮助团队建立可复制的日攻多人协作机制。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日攻多人",
+  "alternateName": "日攻多人官方站",
+  "url": "https://www.rigongduoren.example/",
+  "inLanguage": "zh-CN",
+  "description": "日攻多人官方品牌站：聚焦日攻多人协同攻防体系，提供多人协作流程、日攻多人训练体系、看板工具与实战复盘。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日攻多人",
+    "url": "https://www.rigongduoren.example/",
+    "logo": "https://www.rigongduoren.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f4fd8;
+  --primary-dark:#12308f;
+  --primary-light:#4d79f0;
+  --accent:#ff6b3d;
+  --accent-soft:#ffe6dd;
+  --ink:#1b2233;
+  --ink-soft:#4a5468;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --bg-alt:#eef2fb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,110,.08);
+  --shadow-hover:0 18px 44px rgba(20,40,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--primary-dark);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.5px;color:var(--primary-dark)}
+.logo:hover{text-decoration:none;color:var(--primary-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 38px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.28);
+}
+.nav-toggle{
+  display:none;background:var(--bg-alt);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--primary-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg-alt);color:var(--primary-dark);text-decoration:none}
+.main-nav a.is-active{background:var(--primary);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(255,107,61,.18),transparent 60%),
+    radial-gradient(800px 480px at 5% 10%,rgba(31,79,216,.16),transparent 62%),
+    linear-gradient(180deg,#eef3ff 0%,var(--bg) 100%);
+  padding:4rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:var(--accent-soft);color:#b53a12;border:1px solid #ffc9b5;
+  font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.5px}
+.hero h1 span{color:var(--primary)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.7rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 22px rgba(31,79,216,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary-dark)}
+.btn-ghost:hover{border-color:var(--primary-light);transform:translateY(-2px);text-decoration:none;background:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.55rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:8px 22px 22px 22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--primary-dark);
+}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:var(--bg-alt)}
+
+/* about cards */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d4f8}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.7rem;
+  background:linear-gradient(135deg,rgba(31,79,216,.14),rgba(255,107,61,.16));font-size:1.15rem;
+}
+
+/* process steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;counter-increment:step;transition:transform .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);border-color:var(--primary-light)}
+.step::before{
+  content:"0" counter(step);position:absolute;top:-14px;left:1.1rem;
+  background:var(--primary);color:#fff;font-size:.78rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;
+  letter-spacing:1px;
+}
+.step h3{margin:.5rem 0 .45rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* filter + posts */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:600;
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-wrap{margin-left:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.search-wrap input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  min-width:200px;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--primary-light);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.14)}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d4f8}
+.post-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-alt)}
+.post-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.post:hover .post-thumb img{transform:scale(1.05)}
+.post-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--primary-dark);
+  font-size:.76rem;font-weight:800;padding:.22rem .6rem;border-radius:8px;letter-spacing:.4px;
+}
+.post-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.45}
+.post-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.83rem;color:#7b869c}
+.post-actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .65rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--primary-light);color:var(--primary-dark)}
+.mini-btn.is-liked{background:#fff0ea;border-color:#ffb9a0;color:#c9451d}
+.mini-btn.is-saved{background:#eaf0ff;border-color:#b9cafa;color:var(--primary-dark)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty-tip.show{display:block}
+
+/* compare table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:660px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-alt);color:var(--primary-dark);font-size:.88rem;letter-spacing:.3px;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8faff}
+td strong{color:var(--primary-dark)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:#f6f9ff}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--bg-alt);color:var(--primary-dark);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 62%,#3b6df0);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:0 22px 50px rgba(18,48,143,.28);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.95rem);color:#fff}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.98rem}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.btn-white{background:#fff;color:var(--primary-dark)}
+.btn-white:hover{background:#f0f4ff;text-decoration:none;color:var(--primary-dark)}
+.btn-outline{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.2);text-decoration:none;color:#fff}
+
+/* footer */
+.site-footer{background:#111a30;color:#c2cbe0;padding:3rem 0 1.6rem;margin-top:3.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer p{font-size:.9rem;color:#9aa7c2;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c2cbe0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #24304f;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8b98b5}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#111a30;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);transition:opacity .28s,transform .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--primary-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(17,26,48,.55);display:grid;place-items:center;padding:1.2rem;z-index:300;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 26px 60px rgba(0,0,0,.3);
+  transform:translateY(12px);transition:transform .25s;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-box p{margin:0 0 1rem;color:var(--ink-soft);font-size:.92rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;margin-bottom:.8rem;font-family:inherit;
+}
+.modal-close{
+  border:none;background:var(--bg-alt);color:var(--primary-dark);border-radius:10px;padding:.4rem .9rem;
+  font-weight:700;cursor:pointer;font-size:.88rem;
+}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .about-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .posts{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr;padding:2.2rem 1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:460px;padding:.6rem 1rem 1rem}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .8rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1rem}
+  .about-grid,.steps,.posts{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  section{padding:2.8rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="日攻多人 首页">
+      <span class="logo-mark" aria-hidden="true">日攻</span>
+      日攻多人
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">关于日攻多人</a></li>
+        <li><a href="#process">协同流程</a></li>
+        <li><a href="#insights">实战洞察</a></li>
+        <li><a href="#compare">方案对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">日攻多人 · 多人协同攻防品牌站</span>
+        <h1>日攻多人：让团队用同一套节奏完成协同攻防</h1>
+        <p class="lead">日攻多人不是简单地把人凑在一起，而是用清晰的分工、统一的节奏与可复盘的记录，让多人协同攻防在每一天都稳定推进。从目标拆解到执行反馈，日攻多人提供完整的流程、工具与训练体系。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#process">查看日攻多人流程</a>
+          <a class="btn btn-ghost" href="#join">获取协同手册</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4 阶段</b><span>日攻多人标准流程</span></div>
+          <div class="stat"><b>12 类</b><span>多人协同角色模板</span></div>
+          <div class="stat"><b>24 小时</b><span>复盘与反馈闭环</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/rigongduoren-hero/900/640" width="900" height="640" alt="日攻多人团队成员围绕看板讨论每日协同攻防计划">
+        <div class="hero-badge">今日协同看板 · 同步率 96%</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Positioning</span>
+        <h2>什么是日攻多人，为什么它值得被认真对待</h2>
+        <p>日攻多人强调“每天一次、多人协作、可被检验”。它面向需要高频协同的团队与个人，把零散的动作组织成可重复的日常机制，让协作不再依赖临时沟通，而是依托结构与记录。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>每日节奏，让日攻多人可执行</h3>
+          <p>日攻多人的核心是“日”。每天固定时间进入协同状态，明确当日主线任务、协同接口与完成标准，避免多人协作时信息错位和重复劳动。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>多人分工，让日攻多人有弹性</h3>
+          <p>在日攻多人体系里，每个人都知道自己负责的环节、需要交付的中间产物，以及何时需要同步。角色清晰，协同就会变得轻盈。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">↺</div>
+          <h3>持续复盘，让日攻多人能进化</h3>
+          <p>每天结束后回看协同过程，记录卡点、有效做法与改进项。日攻多人把复盘当作日常的一部分，让下一次协同比这一次更顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>日攻多人的四阶段协同流程</h2>
+        <p>一套可落地的日攻多人流程，通常由四个连续阶段组成。每个阶段都有明确输入与输出，团队成员只需按节奏推进，就能保持协同质量。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>目标对齐</h3>
+          <p>开场十分钟明确今日主线、协同接口与验收标准，让所有参与日攻多人的成员站在同一张地图上。</p>
+        </article>
+        <article class="step">
+          <h3>角色分派</h3>
+          <p>根据任务复杂度分配主责、协同、旁路支持三类角色，确保日攻多人过程中的每个环节都有明确归属。</p>
+        </article>
+        <article class="step">
+          <h3>并行推进</h3>
+          <p>成员在各自任务块内推进，在约定节点短时同步，及时暴露阻塞点，避免多人攻防协同出现断档。</p>
+        </article>
+        <article class="step">
+          <h3>收口复盘</h3>
+          <p>确认交付、记录偏差、沉淀做法。日攻多人强调每日收口，让经验留在团队里，而不是留在个人记忆中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" class="reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>日攻多人实战洞察与经验分享</h2>
+        <p>从一线协同场景中整理的观察、方法与评论，覆盖流程设计、角色协同、工具使用与复盘机制，帮助团队把日攻多人真正用出效果。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="flow">流程设计</button>
+        <button class="chip" data-filter="role">角色协同</button>
+        <button class="chip" data-filter="tool">工具实践</button>
+        <button class="chip" data-filter="review">复盘机制</button>
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索日攻多人内容</label>
+          <input id="searchInput" type="search" placeholder="搜索日攻多人文章关键词" autocomplete="off">
+          <button class="mini-btn" id="copyLink" type="button">🔗 复制链接</button>
+        </div>
+      </div>
+      <div class="posts" id="postGrid">
+        <article class="post" data-cat="flow" data-title="日攻多人流程 目标拆解 协同节奏">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-1/720/450" width="720" height="450" alt="日攻多人流程设计中团队拆分每日协同目标的现场">
+            <span class="post-cat">流程设计</span>
+          </div>
+          <div class="post-body">
+            <h3>把大任务拆成日攻多人可执行的小单元</h3>
+            <p>目标过大是多人协同最常见的问题。把主线任务拆到半天可完成、可验证的粒度，再按协同接口串接，日攻多人才能真正跑起来。</p>
+            <div class="post-meta"><span>2026-12-01</span><span>阅读 1.2k</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="86">👍 赞 <span>86</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="role" data-title="日攻多人角色 主责 协同 旁路支持">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-2/720/450" width="720" height="450" alt="日攻多人角色协同中主责人与协同成员确认接口的场景">
+            <span class="post-cat">角色协同</span>
+          </div>
+          <div class="post-body">
+            <h3>三人协同模型：日攻多人里的角色边界怎么划</h3>
+            <p>主责人负责结果、协同成员负责接口、旁路支持负责补位。边界清楚之后，日攻多人的沟通成本会明显下降，返工也更少。</p>
+            <div class="post-meta"><span>2026-11-28</span><span>阅读 980</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="64">👍 赞 <span>64</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="tool" data-title="日攻多人看板 工具 同步 记录">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-3/720/450" width="720" height="450" alt="日攻多人看板工具界面展示多人协同任务状态">
+            <span class="post-cat">工具实践</span>
+          </div>
+          <div class="post-body">
+            <h3>一块看板如何承载日攻多人的全部协同信息</h3>
+            <p>看板不是装饰，而是日攻多人的公共记忆。列表示状态、标签表示角色、评论记录阻塞点，信息集中后，协同争议自然减少。</p>
+            <div class="post-meta"><span>2026-11-25</span><span>阅读 1.5k</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="112">👍 赞 <span>112</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="review" data-title="日攻多人复盘 会议 改进项">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-4/720/450" width="720" height="450" alt="日攻多人每日复盘会议中团队成员记录改进项">
+            <span class="post-cat">复盘机制</span>
+          </div>
+          <div class="post-body">
+            <h3>十五分钟复盘：让日攻多人每天都能微调一次</h3>
+            <p>复盘不求长，只求具体。记录当天最顺的环节、最堵的节点、明日要改的一个动作，日攻多人就会在连续迭代中越来越稳。</p>
+            <div class="post-meta"><span>2026-11-21</span><span>阅读 760</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="48">👍 赞 <span>48</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="flow" data-title="日攻多人 同步节点 阻塞 节奏">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-5/720/450" width="720" height="450" alt="日攻多人协同节奏中成员在同步节点快速沟通">
+            <span class="post-cat">流程设计</span>
+          </div>
+          <div class="post-body">
+            <h3>同步节点设在哪里，日攻多人效率才最高</h3>
+            <p>同步点太少容易偏航，太多又打断推进。建议把同步节点放在接口交付前，让日攻多人成员在关键处对齐，其余时间保持专注。</p>
+            <div class="post-meta"><span>2026-11-18</span><span>阅读 890</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="73">👍 赞 <span>73</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="role" data-title="日攻多人 新人 融入 协作习惯">
+          <div class="post-thumb">
+            <img src="https://picsum.photos/seed/rigongduoren-6/720/450" width="720" height="450" alt="新成员在日攻多人协作中学习角色分工与流程">
+            <span class="post-cat">角色协同</span>
+          </div>
+          <div class="post-body">
+            <h3>新人如何在一周内融入日攻多人协作节奏</h3>
+            <p>给新人清晰的流程速览、可观察的示范日与明确的最小职责，让其在日攻多人中先参与、再承担，融入速度会快很多。</p>
+            <div class="post-meta"><span>2026-11-14</span><span>阅读 640</span></div>
+            <div class="post-actions">
+              <button class="mini-btn like" type="button" data-count="39">👍 赞 <span>39</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的日攻多人内容，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="compare" class="alt reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comparison</span>
+        <h2>不同协同方式下的日攻多人落地对比</h2>
+        <p>同样的多人协同攻防目标，采用不同组织方式，结果差异明显。下表从沟通成本、交付稳定性与复盘价值三个角度，对常见做法做对比。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption style="position:absolute;left:-9999px">日攻多人不同协同方式对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">协同方式</th>
+              <th scope="col">沟通成本</th>
+              <th scope="col">交付稳定性</th>
+              <th scope="col">复盘价值</th>
+              <th scope="col">适配场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>日攻多人标准流程</strong></td>
+              <td>低，节点明确</td>
+              <td>高，接口清晰</td>
+              <td>高，记录完整</td>
+              <td>高频迭代的多人协同任务</td>
+            </tr>
+            <tr>
+              <td>临时拉群协同</td>
+              <td>高，信息分散</td>
+              <td>中，易出现断层</td>
+              <td>低，缺少沉淀</td>
+              <td>一次性、低复杂度任务</td>
+            </tr>
+            <tr>
+              <td>强流程审批协同</td>
+              <td>中，等待较多</td>
+              <td>高，节奏偏慢</td>
+              <td>中，偏重结果</td>
+              <td>合规与风险敏感型任务</td>
+            </tr>
+            <tr>
+              <td>自助式异步协同</td>
+              <td>中，依赖自觉</td>
+              <td>低，进度难控</td>
+              <td>中，需要额外整理</td>
+              <td>跨时区、弱耦合协作</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="reveal">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把日攻多人带回你的团队</h2>
+          <p>领取《日攻多人协同手册》，内含四阶段流程模板、角色分工表、每日复盘记录格式与看板配置建议，帮助你在一周内搭建起可用的多人协同机制。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-white" id="joinBtn" type="button">领取协同手册</button>
+          <button class="btn btn-outline" id="shareBtn" type="button">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt reveal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>日攻多人常见问题解答</h2>
+        <p>关于日攻多人的适用范围、团队规模、工具选择与落地节奏，集中回答最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日攻多人适合多大的团队规模？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日攻多人在三到十五人的团队中最容易见效。人数太少时协同接口价值有限，人数太多则需要按小组再切分，每组独立走一遍日攻多人流程，再通过组长层做跨组同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日攻多人必须每天开会吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必须。日攻多人强调的是节奏，而不是会议形式。开场的十分钟对齐可以是站立短会，也可以是看板留言加一次简短语音，关键是信息和标准在当天开始前被所有成员看到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日攻多人需要专门的工具吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>工具是载体而非目的。任何支持任务状态、责任人字段与评论记录的看板都能承载日攻多人。真正的关键是字段设计要稳定，让状态、角色和阻塞原因在每一天都保持一致口径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断日攻多人是否真的起作用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三个信号：阻塞点被暴露的平均时长是否缩短、同一类问题是否在复盘后不再重复出现、成员是否能在不看聊天记录的情况下说清当天主线与自己的接口。三者同时改善，说明日攻多人已进入有效状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日攻多人落地通常需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从选试点小组到形成稳定习惯，通常需要三到四周。第一周跑通流程、第二周补齐角色与接口、第三周开始固定复盘记录、第四周把有效做法写入团队默认规范，之后再按周期微调。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>日攻多人</h3>
+        <p>日攻多人官方品牌站，专注多人协同攻防的流程设计、角色协同与复盘机制，帮助团队建立每天可执行的协同节奏。</p>
+        <p>地址：上海市浦东新区协同创新中心 B 座 12 层</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于日攻多人</a></li>
+          <li><a href="#process">协同流程</a></li>
+          <li><a href="#insights">实战洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>协同资源</h3>
+        <ul>
+          <li><a href="#join">协同手册领取</a></li>
+          <li><a href="#compare">方案对比</a></li>
+          <li><a href="#insights">看板配置建议</a></li>
+          <li><a href="#join">复盘记录模板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@rigongduoren.example</li>
+          <li>合作：partners@rigongduoren.example</li>
+          <li>工作日 9:30 - 18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日攻多人 · 保留所有权利</span>
+      <span>日攻多人协同体系 · 让多人协作每天都有节奏</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <h3 id="joinTitle">领取日攻多人协同手册</h3>
+    <p>留下你的邮箱，我们将把《日攻多人协同手册》发送给你。</p>
+    <input type="email" id="joinEmail" placeholder="请输入工作邮箱" aria-label="工作邮箱">
+    <button class="btn btn-primary" id="submitJoin" type="button">提交领取</button>
+    <button class="modal-close" id="closeJoin" type="button">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // active nav highlight
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function updateActive(){
+    var pos=window.scrollY+120,current=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href')==='#'+current.id);
+    });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  // reveal
+  var revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+    },{threshold:0.12});
+    revealEls.forEach(function(el){io.observe(el);});
+  } else {
+    revealEls.forEach(function(el){el.classList.add('visible');});
+  }
+
+  // toast
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    posts.forEach(function(p){
+      var cat=p.getAttribute('data-cat');
+      var text=p.getAttribute('data-title')+' '+p.textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchQ=(q===''||text.toLowerCase().indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      p.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('is-active');});
+      c.classList.add('is-active');
+      activeFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // likes + save
+  posts.forEach(function(p){
+    var likeBtn=p.querySelector('.like');
+    var saveBtn=p.querySelector('.save');
+    var liked=false;
+    likeBtn.addEventListener('click',function(){
+      var span=likeBtn.querySelector('span');
+      var n=parseInt(likeBtn.getAttribute('data-count'),10);
+      if(!liked){ n++; liked=true; likeBtn.classList.add('is-liked'); }
+      else { n--; liked=false; likeBtn.classList.remove('is-liked'); }
+      likeBtn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这篇日攻多人内容':'已取消收藏');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给协同成员');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:'日攻多人 · 多人协同攻防品牌站',text:'来看看这套日攻多人协同流程',url:url}).catch(function(){});
+    } else {
+      showToast('分享提示：复制本页链接发送给同事即可');
+      if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(url).catch(function(){});}
+    }
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // modal join
+  var joinModal=document.getElementById('joinModal');
+  var joinBtn=document.getElementById('joinBtn');
+  var closeJoin=document.getElementById('closeJoin');
+  var submitJoin=document.getElementById('submitJoin');
+  var joinEmail=document.getElementById('joinEmail');
+  function openModal(){
+    joinModal.classList.add('show');
+    joinModal.setAttribute('aria-hidden','false');
+    joinEmail.focus();
+  }
+  function closeModal(){
+    joinModal.classList.remove('show');
+    joinModal.setAttribute('aria-hidden','true');
+  }
+  joinBtn.addEventListener('click',openModal);
+  closeJoin.addEventListener('click',closeModal);
+  joinModal.addEventListener('click',function(e){ if(e.target===joinModal) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+  submitJoin.addEventListener('click',function(){
+    var v=joinEmail.value.trim();
+    if(!v || v.indexOf('@')<1){ showToast('请填写有效的工作邮箱'); return; }
+    closeModal();
+    joinEmail.value='';
+    showToast('领取成功，协同手册将发送至你的邮箱');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
