@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清美女_高清美女写真欣赏_人像摄影精选</title>
+<meta name="description" content="高清美女写真欣赏平台，汇集优质人像摄影作品与摄影技巧解析，提供高清美女图片筛选、摄影资讯与审美指南，发现人像之美。">
+<meta name="keywords" content="高清美女,人像摄影,写真欣赏,高清美女写真,摄影技巧">
+<meta property="og:title" content="高清美女 | 人像摄影之美">
+<meta property="og:description" content="高清美女写真欣赏与人像摄影指南，发现光影中的人像之美。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#b4476e;
+  --brand-dark:#8c3355;
+  --brand-light:#f4dbe4;
+  --ink:#241d26;
+  --ink-soft:#5b5260;
+  --line:#e6dde2;
+  --bg:#fbf8fa;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(72,28,52,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,250,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.08em;color:var(--brand-dark)}
+.logo span{color:var(--brand);font-weight:600;font-size:.72rem;display:block;letter-spacing:.22em;line-height:1}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand-dark)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.4rem;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#4a1e33 0%,#8c3355 45%,#b4476e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.20),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;padding:clamp(2.6rem,7vw,5.4rem) 0}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.28;letter-spacing:.02em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffd9e6}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:#f6e3ea;max-width:34em;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 44px rgba(20,5,14,.42);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;max-width:34em}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .8rem}
+.hero-stats strong{display:block;font-size:1.35rem;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#f0d5df}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5.5vw,4.4rem) 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,2.05rem);line-height:1.35;margin-bottom:.6rem}
+.section-head h2::before{content:"";display:inline-block;width:.5em;height:.5em;background:var(--brand);border-radius:50%;margin-right:.5em;vertical-align:.12em}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 筛选/搜索 */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-right:0;
+  border-radius:999px 0 0 999px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:.62rem 1.15rem;border-radius:0 999px 999px 0;
+  cursor:pointer;font-size:.92rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.36rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem}
+.result-note strong{color:var(--brand-dark)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.5rem}
+.grid-3{grid-template-columns:repeat(auto-fill,minmax(275px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card-media{position:relative;overflow:hidden;background:var(--brand-light)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(36,29,38,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem;line-height:1.5}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--brand-dark)}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.3rem .7rem;border-radius:999px;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.meta{font-size:.78rem;color:#8b8192}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 特色内容 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature-text h2{font-size:clamp(1.35rem,2.5vw,1.95rem);margin-bottom:.8rem}
+.feature-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.check-list{list-style:none;margin:1rem 0 0}
+.check-list li{padding-left:1.7rem;position:relative;margin-bottom:.55rem;color:var(--ink-soft);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* 摄影要点 */
+.aspects{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.aspect{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.aspect:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.aspect .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;
+  border-radius:10px;background:var(--brand-light);color:var(--brand-dark);font-weight:800;
+  margin-bottom:.7rem;font-size:.95rem;
+}
+.aspect h3{font-size:1.02rem;margin-bottom:.4rem}
+.aspect p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.news{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.news:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.news img{width:104px;height:78px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.news h3{font-size:.98rem;line-height:1.5;margin-bottom:.3rem}
+.news p{font-size:.85rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60em}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.15rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin-top:.7rem;color:var(--ink-soft);font-size:.92rem}
+
+/* CTA 条 */
+.cta{
+  background:linear-gradient(120deg,#8c3355,#b4476e);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin-bottom:.5rem}
+.cta p{color:#f4dde6;font-size:.95rem;max-width:44em}
+
+/* 页脚 */
+footer.site-footer{background:#241d26;color:#c9c0cf;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+footer.site-footer .logo{color:#fff}
+footer.site-footer .logo span{color:#f0b9cd}
+footer.site-footer p{font-size:.88rem;color:#a79dae;margin-top:.7rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none}
+footer ul li{margin-bottom:.35rem}
+footer a{color:#c9c0cf;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8d8395;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(140,51,85,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#241d26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .feature{grid-template-columns:1fr}
+  .feature-img{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    flex:1 0 100%;max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .8rem}
+  nav.main-nav a{display:block;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .news img{width:84px;height:66px}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">高清美女<span>PORTRAIT GALLERY</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery" class="active">写真精选</a></li>
+        <li><a href="#feature">审美观察</a></li>
+        <li><a href="#craft">摄影要点</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div>
+      <p style="font-size:.82rem;letter-spacing:.24em;color:#f0b9cd;margin-bottom:.9rem">人像摄影 · 光影美学</p>
+      <h1>高清美女：在<em>光与影</em>之间，记录真实的人像之美</h1>
+      <p class="lead">这里汇集经过筛选的人像摄影作品与创作笔记。我们关注高清美女的质感表达、光线层次与情绪细节，也分享可落地的拍摄思路，让每一次快门都更接近你心中的画面。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#gallery">浏览写真精选</a>
+        <a class="btn btn-ghost" href="#craft">阅读摄影要点</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,860+</strong><span>已收录影像</span></div>
+        <div><strong>320+</strong><span>创作笔记</span></div>
+        <div><strong>48</strong><span>专题合集</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70"
+           alt="自然光下的高清美女侧脸人像，柔和光影呈现细腻肌理" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<section id="gallery" class="alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>高清美女写真精选</h2>
+      <p>按风格标签与关键词快速筛选，查看不同光线条件下的人像作品说明与拍摄参数。</p>
+    </div>
+
+    <div class="tools">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索写真主题</label>
+        <input type="search" id="searchInput" placeholder="搜索：逆光 / 街拍 / 胶片 …" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="风格标签筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="自然光">自然光</button>
+        <button class="tag" data-tag="棚拍">棚拍</button>
+        <button class="tag" data-tag="街拍">街拍</button>
+        <button class="tag" data-tag="胶片">胶片</button>
+        <button class="tag" data-tag="定妆">定妆</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">共 <strong>8</strong> 组精选人像，当前显示全部。</p>
+
+    <div class="grid grid-3" id="cardGrid">
+
+      <article class="card" data-tag="自然光" data-key="逆光 窗边 自然光 柔光">
+        <div class="card-media">
+          <span class="badge">自然光</span>
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="窗边逆光下高清美女半身人像，发丝边缘形成柔和光晕" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">窗边逆光：发丝光的三种处理方式</a></h3>
+          <p>以大面积窗户作为主光源，用白墙作反光板补足面部阴影，让高清美女的轮廓光与肤色过渡保持自然。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="128" type="button">♥ 128</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="棚拍" data-key="棚拍 侧光 肖像 背景">
+        <div class="card-media">
+          <span class="badge">棚拍</span>
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="影棚侧光下高清美女肖像，深色背景凸显面部立体层次" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">棚拍侧光：把立体感交给明暗交界</a></h3>
+          <p>单灯加柔光箱置于侧前方四十五度，观察鼻梁与颧骨的明暗交界线，是塑造高清美女面部结构最稳妥的做法。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="96" type="button">♥ 96</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="街拍" data-key="街拍 城市 抓拍 动态">
+        <div class="card-media">
+          <span class="badge">街拍</span>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="城市街头抓拍的高清美女回眸瞬间，背景虚化突出人物" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">城市街拍：把环境变成叙事的一部分</a></h3>
+          <p>选择有重复线条的立面与橱窗，等待光线穿过建筑的间隙，抓拍高清美女在移动中的自然姿态与眼神。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="143" type="button">♥ 143</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="胶片" data-key="胶片 颗粒 色调 复古">
+        <div class="card-media">
+          <span class="badge">胶片</span>
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=70" alt="胶片质感的高清美女特写，颗粒与暖调表现复古氛围" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">胶片质感：颗粒与暖调的分寸感</a></h3>
+          <p>胶片风格并非简单加颗粒。控制高光溢出与肤色偏黄的程度，才能让高清美女的细节在复古色调里依然干净。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="117" type="button">♥ 117</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="定妆" data-key="定妆 妆容 特写 肤质">
+        <div class="card-media">
+          <span class="badge">定妆</span>
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=70" alt="高清美女定妆特写，均匀柔光展现清晰妆容与皮肤质感" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">定妆特写：妆面与肤质的平衡</a></h3>
+          <p>特写镜头放大一切瑕疵，柔和均匀的面光配合中长焦压缩，能让高清美女的妆面过渡在画面中显得干净通透。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="88" type="button">♥ 88</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="自然光" data-key="自然光 阴天 散射 户外">
+        <div class="card-media">
+          <span class="badge">自然光</span>
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="阴天散射光下高清美女户外人像，肤色均匀柔和" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">阴天散射光：被低估的柔光箱</a></h3>
+          <p>云层相当于巨大的柔光布，色温稳定、光比小。稍作面部朝向调整，就能得到层次细腻的高清美女户外人像。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="74" type="button">♥ 74</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="棚拍" data-key="棚拍 背景 色彩 简约">
+        <div class="card-media">
+          <span class="badge">棚拍</span>
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="浅色纯背景棚拍高清美女全身人像，服装色彩与背景协调" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">纯色背景：让人物成为唯一焦点</a></h3>
+          <p>背景纸的颜色决定整体气质。低饱和的暖灰或浅粉与肤色相容，能让高清美女的服装色彩更集中地被看见。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="102" type="button">♥ 102</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="街拍" data-key="街拍 傍晚 暖光 城市">
+        <div class="card-media">
+          <span class="badge">街拍</span>
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=70" alt="傍晚余晖中的高清美女街拍，暖色侧光勾勒轮廓" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3><a href="#gallery">傍晚余晖：黄金半小时的色彩游戏</a></h3>
+          <p>太阳落山前的低角度光线自带方向性，抓住这段时间拍摄高清美女，暖调轮廓与冷调环境阴影会形成天然对比。</p>
+          <div class="card-foot">
+            <button class="mini-btn like-btn" data-count="131" type="button">♥ 131</button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty" id="emptyTip" hidden>没有匹配的写真主题，试试更宽泛的关键词，例如“自然光”或“街拍”。</div>
+    </div>
+  </div>
+</section>
+
+<section id="feature">
+  <div class="container feature">
+    <figure class="feature-img">
+      <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="摄影师在户外与高清美女沟通拍摄角度，调整光线方向" loading="lazy" width="800" height="533">
+    </figure>
+    <div class="feature-text">
+      <h2>审美观察：好的人像，先有感受再有参数</h2>
+      <p>高清美女之所以耐看，并不只取决于像素。真正让画面停留的，是人物与镜头之间的信任感、光线的方向感，以及画面里那些没有被刻意安排的小动作。</p>
+      <p>我们建议每次拍摄前先花十分钟沟通：确认想要的情绪、服装与场景的关系、是否需要特写细节。沟通到位之后，参数往往只是执行层面的问题。</p>
+      <ul class="check-list">
+        <li>先确定光线方向，再决定人物站位与背景选择</li>
+        <li>用中长焦减少透视变形，让五官比例更接近日常观感</li>
+        <li>保留皮肤纹理，后期只做统一的色调与明暗整理</li>
+        <li>一组照片里留出三到五张情绪上的“不完美”，画面会更真实</li>
+      </ul>
+      <div class="hero-actions" style="margin-top:1.4rem">
+        <button class="btn btn-primary" type="button" id="shareBtn" style="background:var(--brand);color:#fff">复制页面链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="craft" class="alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>高清美女拍摄要点</h2>
+      <p>从光线、镜头、姿态到后期，四个环节决定成片的稳定度。以下要点适用于多数人像拍摄场景。</p>
+    </div>
+    <div class="aspects">
+      <div class="aspect">
+        <span class="num">01</span>
+        <h3>光线：先找方向，再找强度</h3>
+        <p>侧光塑造结构，顺光保证肤色均匀，逆光制造氛围。拍摄高清美女时，优先判断主光方向，再决定是否用反光板或柔光布降低光比。</p>
+      </div>
+      <div class="aspect">
+        <span class="num">02</span>
+        <h3>镜头：75mm 到 135mm 的取舍</h3>
+        <p>中长焦压缩背景、减少鼻子变大等透视问题。室内空间不足时退而使用 50mm，注意让被摄者稍微侧身，避免正对镜头造成变形。</p>
+      </div>
+      <div class="aspect">
+        <span class="num">03</span>
+        <h3>姿态：给手一个明确的去处</h3>
+        <p>手部动作是姿态的核心。扶帽檐、拨发丝、整理袖口，都是自然且可复用的选择，能有效缓解被摄者的紧张感。</p>
+      </div>
+      <div class="aspect">
+        <span class="num">04</span>
+        <h3>后期：克制的统一色调</h3>
+        <p>先校正白平衡与曝光，再统一整组的色调倾向。皮肤细节保留原样，仅适度调整明暗过渡，让高清美女的质感不被磨皮抹平。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <div class="section-head">
+      <h2>影像资讯与创作动态</h2>
+      <p>人像领域的新器材、新展览与创作随手记，帮助你在拍摄之外持续积累审美经验。</p>
+    </div>
+    <div class="news-list">
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="摄影器材与镜头摆放，展示人像拍摄常用设备" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">冬季人像拍摄：低温环境下的三点注意事项</a></h3>
+          <p>电池续航下降、屏幕偏冷、模特体感与表情控制，是冬季户外人像最常见的三个问题。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=70" alt="城市人像摄影展览现场，观众在观看大幅人像作品" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">年度人像摄影展：从纪实到时尚的审美转向</a></h3>
+          <p>本届展览更强调真实肤质与自然光影，对“高清美女”的呈现方式回到人物本身。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=300&q=70" alt="摄影师查看相机屏幕中的高清美女照片细节" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">成片复盘：为什么这组照片选了 12 张中的第 3 张</a></h3>
+          <p>眼神方向、手部位置与背景线条的干扰，是挑选成片时最有决定性的三个变量。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=300&q=70" alt="人像摄影师在户外调整反光板角度，与模特沟通光线" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">反光板入门：白色与银色的差别有多大</a></h3>
+          <p>白色反光板补光柔和、色温中性；银色更硬更亮，适合需要提升眼神光的特写场景。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1500048993953-d23a436266cf?auto=format&fit=crop&w=300&q=70" alt="高清美女在柔和室内光线下正面肖像，细节清晰" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">从“好看”到“可信”：人像修图的边界讨论</a></h3>
+          <p>适度修饰与过度改造之间，有一条以真实肤质为参照的线，越过它画面就会失去说服力。</p>
+        </div>
+      </article>
+      <article class="news">
+        <img src="https://images.unsplash.com/photo-1541823709867-1b206113eafd?auto=format&fit=crop&w=300&q=70" alt="手持相机的人像摄影练习，取景框对准户外人物" loading="lazy" width="300" height="225">
+        <div>
+          <h3><a href="#news">新手练习计划：用两周拍好一组高清美女肖像</a></h3>
+          <p>第一周固定光线练构图，第二周更换场景练沟通，两周之后回看自己的取景习惯变化。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>常见问答</h2>
+      <p>关于浏览、分享与创作，这里整理了读者最常提出的问题。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>这个平台的内容是如何筛选的？</summary>
+        <p>我们以光线质量、人物状态、构图完整度与后期克制程度四项作为筛选标准，优先收录细节清晰、情绪真实的高清美女作品，并附上简要的拍摄说明。</p>
+      </details>
+      <details>
+        <summary>使用手机可以完成人像拍摄吗？</summary>
+        <p>可以。手机的人像模式适合中距离拍摄，关键仍是选择柔和的方向性光源，并让人物与背景之间留出足够距离，避免背景虚化出现边缘生硬的问题。</p>
+      </details>
+      <details>
+        <summary>如何保存喜欢的写真主题？</summary>
+        <p>在任意写真卡片上点击“收藏”按钮即可切换状态，按钮变为实心时表示已收藏。收藏状态仅保存在当前浏览器中。</p>
+      </details>
+      <details>
+        <summary>可以投稿自己的摄影作品吗？</summary>
+        <p>欢迎分享。请准备 3 到 6 张同组作品、简要的拍摄思路与设备信息，并确认拥有作品的使用权。我们会在收到后给出反馈意见。</p>
+      </details>
+      <details>
+        <summary>页面中的图片可以转载使用吗？</summary>
+        <p>页面展示图片来自公开图片库，仅用于内容展示与学习交流。如需商业使用，请前往对应图片库获取授权。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>让下一组高清美女作品更有分量</h2>
+        <p>订阅每周影像笔记，获取光线观察、拍摄复盘与审美专题。没有冗长推送，只有能立刻用上的拍摄建议。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button" id="shareBtn2">复制页面链接</button>
+        <a class="btn btn-ghost" href="#gallery">返回写真精选</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top">高清美女<span>PORTRAIT GALLERY</span></a>
+        <p>专注人像摄影的内容平台，记录光线、人物与情绪之间的关系。以克制的表达呈现高清美女的真实质感。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">写真精选</a></li>
+          <li><a href="#feature">审美观察</a></li>
+          <li><a href="#craft">拍摄要点</a></li>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题标签</h4>
+        <ul>
+          <li><a href="#gallery">自然光人像</a></li>
+          <li><a href="#gallery">棚拍肖像</a></li>
+          <li><a href="#gallery">城市街拍</a></li>
+          <li><a href="#gallery">胶片质感</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 高清美女 · 人像摄影内容平台</span>
+      <span>页面更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"高清美女",
+  "alternateName":"高清美女人像摄影平台",
+  "description":"高清美女写真欣赏与人像摄影指南，提供人像筛选、摄影技巧与影像资讯。",
+  "inLanguage":"zh-CN",
+  "url":"https://example.com/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"高清美女",
+    "description":"人像摄影内容平台，聚焦高清美女写真欣赏与拍摄创作方法。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var resultNote=document.getElementById('resultNote');
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var tagBar=document.getElementById('tagBar');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=(activeTag==='all')||(card.dataset.tag===activeTag);
+      var keyText=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var qOk=(q==='')||keyText.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown>0;
+    var label=activeTag==='all'?'全部':activeTag;
+    resultNote.innerHTML='共 <strong>'+shown+'</strong> 组精选人像'+(q?'，关键词“'+q+'”':'')+'，当前筛选：'+label+'。';
+  }
+
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'),function(t){
+      t.classList.remove('active');
+    });
+    btn.classList.add('active');
+    activeTag=btn.dataset.tag;
+    applyFilter();
+  });
+
+  searchBtn.addEventListener('click',applyFilter);
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter')applyFilter();});
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.dataset.count,10);
+      var base=parseInt(btn.textContent.replace(/\D/g,''),10);
+      btn.textContent=(liked?'♥ ':'♡ ')+(liked?base+1:base);
+      if(liked)showToast('已点赞，感谢你的喜欢');
+      else showToast('已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已收藏到本地列表':'已取消收藏');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  function copyLink(){
+    var link=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',copyLink);
+  document.getElementById('shareBtn2').addEventListener('click',copyLink);
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.pageYOffset>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections=['gallery','feature','craft','news','faq'].map(function(id){return document.getElementById(id);});
+  window.addEventListener('scroll',function(){
+    var y=window.pageYOffset+140;
+    var current='gallery';
+    sections.forEach(function(sec){
+      if(sec&&sec.offsetTop<=y)current=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
